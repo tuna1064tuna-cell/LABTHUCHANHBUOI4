@@ -1,0 +1,34 @@
+Đi học muộn
+Thầy giáo hỏi:
+- Sao em đi học muộn?
+Học sinh trả lời:
+- Vì em nằm mơ thấy đi du lịch, xa quá nên về trễ ạ.','0');
+
+Kiểm tra miệng
+Thầy hỏi:
+- Em thuộc bài chưa?
+Học sinh:
+- Dạ thuộc rồi ạ, nhưng em quên mang theo sự tự tin nên không dám trả bài.','0');
+
+Bài toán khó
+Thầy:
+- Sao bài này em để trống?
+Học sinh:
+- Dạ em nhường cho bạn khác giải, em sợ giành phần.','0');
+
+Lý do không làm bài tập
+Cô giáo:
+- Sao em không làm bài tập?
+Học sinh:
+- Dạ em đọc đề thấy cô bảo: “Hãy làm bài tập vào vở”,
+mà em chưa tìm được cuốn vở đủ may mắn cho môn này ạ.','0');
+
+Điểm kiểm tra
+Mẹ hỏi:
+- Hôm nay kiểm tra được mấy điểm?
+Con cười:
+- Dạ cô bảo điểm của con rất tròn trịa.
+Mẹ nghi ngờ:
+- Là bao nhiêu?
+Con thì thầm:
+- Dạ… 0 tròn trĩnh…','0');

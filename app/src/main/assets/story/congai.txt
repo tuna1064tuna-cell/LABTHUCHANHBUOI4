@@ -1,0 +1,74 @@
+Vừa đúng vừa sai
+Một bạn trai hỏi bạn gái:
+- Em có giận anh không?
+Cô gái đáp:
+- Em vừa đúng vừa sai.
+Anh chàng ngơ ngác:
+- Là sao?
+Cô gái cười:
+- Đúng là em giận anh, nhưng sai là em vẫn thích anh.','0');
+Đoán tuổi
+Chàng trai hỏi:
+- Em bao nhiêu tuổi rồi?
+Cô gái:
+- Con gái mà, không hỏi tuổi.
+Chàng trai cười:
+- Vậy cho anh xin năm sinh để anh tự tính!
+Cô gái:
+- ... Thôi được, em 18 cộng thêm vài mùa dịch.','0');
+Tin nhắn đã xem
+Cô gái nhắn:
+- Anh đang làm gì đấy?
+Anh chàng đọc xong, bận việc nên quên trả lời.
+Một lúc sau cô gái nhắn tiếp:
+- À, hóa ra anh bận xem mà không bận trả lời.','0');
+Chọn đồ ăn
+Bạn trai hỏi:
+- Em ăn gì anh mua?
+Cô gái:
+- Gì cũng được.
+Anh chàng mua một tô bún đơn giản.
+Cô gái nhìn rồi nói:
+- Em “gì cũng được” nhưng không phải cái “gì” này!','0');
+Tấm hình sống ảo
+Cô gái chụp ảnh tự sướng, chỉnh sửa đủ kiểu rồi gửi cho bạn trai:
+- Anh thấy em ngoài đời và trong hình khác nhau không?
+Anh chàng đáp:
+- Khác chứ em.
+Ngoài đời là người yêu anh.
+Trong hình chắc là người nổi tiếng nào đó.','0');
+Lý do không trả lời
+Cô gái:
+- Sao anh nhắn tin cho em mà 5 phút sau mới trả lời?
+Anh:
+- Vì anh phải mất 4 phút để bình tĩnh lại, kẻo trả lời ngu quá em không yêu nữa.','0');
+Trả lời nhanh
+Cô gái:
+- Anh có yêu em không?
+Anh:
+- Có.
+Cô gái:
+- Sao anh trả lời nhanh vậy?
+Anh:
+- Vì anh sợ chậm một chút thì người khác trả lời trước.','0');
+Bí mật chiều cao
+Cô gái:
+- Em cao mét bao nhiêu anh đoán thử xem?
+Anh trai:
+- Anh đoán em cao khoảng... tầm trái tim anh trở xuống.
+Cô gái:
+- Nịnh quá!
+Anh:
+- Nịnh để được đo tiếp.','0');
+Thích mèo hay thích em
+Cô gái:
+- Anh thích mèo hay thích em hơn?
+Anh:
+- Mèo thích ngủ, em cũng thích ngủ.
+- Mèo hay nhõng nhẽo, em cũng vậy.
+- Nên anh kết luận: anh thích “loại” em.','0');
+Quên ngày kỷ niệm
+Cô gái:
+- Anh nhớ hôm nay là ngày gì không?
+Anh trai tái mặt:
+- Hôm nay là ngày anh nhận ra nếu quên ngày quan trọng của em thì anh sẽ rất nguy hiểm.','0');
